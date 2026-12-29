@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_rnw_testtable1" />
+  <EntityRelationship Name="lk_rnw_testtable1_createdby" />
+  <EntityRelationship Name="lk_rnw_testtable1_modifiedby" />
+  <EntityRelationship Name="owner_rnw_testtable1" />
+  <EntityRelationship Name="team_rnw_testtable1" />
+  <EntityRelationship Name="user_rnw_testtable1" />
+</EntityRelationships>
